@@ -1,0 +1,6 @@
+.venv
+data
+output
+*.zip
+*.pdf
+.idea
